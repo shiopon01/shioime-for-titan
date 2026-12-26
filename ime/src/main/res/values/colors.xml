@@ -1,0 +1,12 @@
+<resources>
+    <color name="shio_background">#00564E</color>
+    <color name="canvas">#F3F5F6</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#182528</color>
+    <color name="muted">#58666D</color>
+    <color name="divider">#E6EAEB</color>
+    <color name="accent">#00675B</color>
+    <color name="tint">#DDF3ED</color>
+    <color name="danger">#B03036</color>
+    <bool name="light_bars">true</bool>
+</resources>

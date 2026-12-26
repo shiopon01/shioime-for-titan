@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name" translatable="false">Shio-Keyboard</string>
+    <string name="subtype_japanese">日本語</string>
+    <string name="keyboard_shortcuts">キーボードショートカット</string>
+    <string name="shortcut_path">設定 → ショートカット → アルファベットキー を開いてください</string>
+    <string name="symbol_picker">%1$s で記号一覧を開く</string>
+</resources>
